@@ -1,0 +1,11 @@
+{
+  "appId": "com.tankgame.app",
+  "appName": "Танчики 3D",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": true
+  }
+}

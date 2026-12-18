@@ -1,0 +1,16 @@
+{
+  "name": "tankgame-3d",
+  "version": "1.0.38",
+  "description": "Танчики 3D (TankGame v38) Android wrapper",
+  "scripts": {
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
